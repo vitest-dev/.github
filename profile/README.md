@@ -1,5 +1,16 @@
 <p align="center">
-<img src="https://user-images.githubusercontent.com/11247099/145112184-a9ff6727-661c-439d-9ada-963124a281f7.png" height="200">
+  <br>
+  <br>
+  <a href="https://vitest.dev" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://vitest.dev/vitest-light.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://vitest.dev/vitest-dark.svg">
+      <img alt="rolldown logo" src="https://vitest.dev/vitest-dark.svg" height="60">
+    </picture>
+  </a>
+  <br>
+  <br>
+  <br>
 </p>
 
 <h1 align="center">
