@@ -17,7 +17,7 @@
 Vitest
 </h1>
 <p align="center">
-A blazing fast unit test framework powered by Vite.
+A next generation testing framework powered by Vite.
 <p>
 <div align="center">
   <a href="https://vitest.dev/">Documentation</a> —
