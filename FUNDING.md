@@ -4,7 +4,7 @@
 
 Vitest is an MIT-licensed open source project and completely free to use. However, the amount of effort needed to maintain and develop new features for Vitest and its ecosystem is not sustainable without proper financial backing. We need your help to achieve this.
 
-Learn more about sponsorship on our [Open Collective](https://opencollective.com/vite).
+Learn more about sponsorship on our [Open Collective](https://opencollective.com/vitest).
 
 ### Why Open Collective?
 
@@ -26,9 +26,9 @@ _List borrowed from [ESLint: "Funding ESLint's Future."](https://eslint.org/blog
 - **Improve website.**
 - **Support upstream dependencies.**
 - **Support important ecosystem plugins.**
-- And more that will benefit Vite in some way.
+- And more that will benefit Vitest in some way.
 
-See all past expenses on our [Open Collective](https://opencollective.com/vite/expenses).
+See all past expenses on our [Open Collective](https://opencollective.com/vitest/expenses).
 
 ### Core Team Member Stipend
 
