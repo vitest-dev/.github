@@ -32,11 +32,11 @@ See all past expenses on our [Open Collective](https://opencollective.com/vitest
 
 ### Core Team Member Stipend
 
-A stipend of up to $3000 USD per calendar month is available to all core team members. Any time spent improving or supporting the project in some way counts towards this stipend: writing code, writing documentation, triaging issues, offering support in our Discord server, attending meetings (and meetups) on behalf of Vitest, contributing to our upstream dependencies, and so on, unless you are already being paid for this work under another contract or agreement. For example, if you are paid by your employer or otherwise contracted to contribute to Vitest, you should not also claim a stipend for those hours.
+A stipend of up to $4000 USD per calendar month is available to all core team members. Any time spent improving or supporting the project in some way counts towards this stipend: writing code, writing documentation, triaging issues, offering support in our Discord server, attending meetings (and meetups) on behalf of Vitest, contributing to our upstream dependencies, and so on, unless you are already being paid for this work under another contract or agreement. For example, if you are paid by your employer or otherwise contracted to contribute to Vitest, you should not also claim a stipend for those hours.
 
-Right now, the stipend is calculated per hour at $50 USD per hour contributed, with a maximum of $3000 USD each month. These numbers may shift as our funding and team size change over time.
+Right now, the stipend is calculated per hour at $50 USD per hour contributed, with a maximum of $4000 USD each month. These numbers may shift as our funding and team size change over time.
 
-To claim, file an expense on our [Open Collective](https://opencollective.com/vitest) with a link to this section as _Additional Information_: https://github.com/vitest-dev/.github/blob/main/FUNDING.md#core-team-member-stipend. You may file in any currency Open Collective supports, as long as the converted amount does not exceed $3000 USD. The number of hours do not need to be described as we trust maintainers to report the amount in good faith.
+To claim, file an expense on our [Open Collective](https://opencollective.com/vitest) with a link to this section as _Additional Information_: https://github.com/vitest-dev/.github/blob/main/FUNDING.md#core-team-member-stipend. You may file in any currency Open Collective supports, as long as the converted amount does not exceed $4000 USD. The number of hours do not need to be described as we trust maintainers to report the amount in good faith.
 
 ## Attribution
 
